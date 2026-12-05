@@ -1,0 +1,25 @@
+{% assign screenshot_path = include.screenshot.image | prepend: "/" %}
+{% assign screenshot_available = false %}
+{% for static_file in site.static_files %}
+  {% if static_file.relative_path == screenshot_path %}
+    {% assign screenshot_available = true %}
+  {% endif %}
+{% endfor %}
+{% if screenshot_available %}
+  <img
+    src="{{ include.screenshot.image | relative_url }}"
+    alt="{{ include.screenshot.alt | escape }}"
+    loading="{{ include.loading | default: 'lazy' }}"
+    {% if include.priority %}fetchpriority="high"{% endif %}>
+{% else %}
+  <!-- Screenshot placeholder: keep this neutral until the real product image is reviewed and approved. -->
+  <div
+    class="screenshot-placeholder{% if include.variant %} screenshot-placeholder-{{ include.variant }}{% endif %}"
+    role="img"
+    aria-label="{{ include.screenshot.title | escape }} product preview placeholder. Screenshot pending review and approval.">
+    <span class="placeholder-label">DDX product preview</span>
+    <span class="placeholder-rule" aria-hidden="true"></span>
+    <strong>{{ include.screenshot.title | escape }}</strong>
+    <span class="placeholder-status">Screenshot pending review</span>
+  </div>
+{% endif %}

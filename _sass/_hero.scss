@@ -11,42 +11,34 @@
 .hero-copy { max-width: 605px; }
 .hero h1 { max-width: 660px; margin: 0; color: $navy; font-size: clamp(2.6rem, 5vw, 4.65rem); font-weight: 760; letter-spacing: -.065em; line-height: 1.08; }
 .hero h1 span { color: $blue; }
+.preview-status { display: inline-flex; align-items: center; gap: 8px; margin: -4px 0 17px; padding: 6px 10px; border: 1px solid #dce7f3; border-radius: 999px; color: #63748d; background: rgba(255,255,255,.72); font-size: .68rem; font-weight: 650; }
+.preview-status::before { width: 6px; height: 6px; border-radius: 50%; background: #d29a3d; content: ""; }
 .hero-lede { max-width: 570px; margin: 24px 0 0; color: #56657d; font-size: clamp(1.02rem, 1.5vw, 1.14rem); line-height: 1.75; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .hero-note { margin: 20px 0 0; color: #8490a2; font-size: .78rem; }
 .hero-visual { position: relative; min-width: 0; padding: 24px 0 24px 12px; }
 
-.hero-flow {
+.hero-screenshot-frame {
   position: relative;
   z-index: 1;
   overflow: hidden;
-  padding: 25px 27px 19px;
-  border: 1px solid rgba(212, 224, 240, .9);
+  margin: 0;
+  border: 1px solid rgba(212, 224, 240, .95);
   border-radius: 18px;
-  background: linear-gradient(145deg, #fff, #f7faff);
+  background: $white;
   box-shadow: 0 28px 70px rgba(25, 55, 102, .14), 0 4px 14px rgba(16, 33, 64, .04);
   transform: perspective(1200px) rotateY(-3deg) rotateX(1deg);
 }
 
-.hero-flow-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 21px; border-bottom: 1px solid $border; }
-.flow-label { color: $navy; font-size: .9rem; font-weight: 750; letter-spacing: -.02em; }
-.flow-status { display: inline-flex; align-items: center; gap: 7px; color: #66748b; font-size: .68rem; }
-.flow-status i { width: 7px; height: 7px; border-radius: 50%; background: $success; box-shadow: 0 0 0 4px rgba(25, 167, 134, .1); }
-.hero-flow-track { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 27px 0 29px; }
-.hero-step { position: relative; display: grid; grid-template-columns: 29px 1fr; align-items: center; column-gap: 9px; row-gap: 5px; }
-.hero-step:not(:last-child)::after { position: absolute; top: 13px; left: 37px; width: calc(100% - 31px); height: 1px; background: #dce5f0; content: ""; }
-.step-index { grid-column: 1 / -1; color: #9aa8bb; font-size: .62rem; font-weight: 700; letter-spacing: .08em; }
-.step-dot { z-index: 1; width: 25px; height: 25px; border: 5px solid #dfeeff; border-radius: 50%; background: $blue; }
-.hero-step.is-current .step-dot { border-color: #dcefff; background: #1a69cd; box-shadow: 0 0 0 5px rgba(43, 133, 247, .11); }
-.hero-step strong { color: $navy; font-size: .79rem; white-space: nowrap; }
-.hero-step small { grid-column: 2; color: #8895a8; font-size: .65rem; }
-.hero-flow-foot { display: flex; align-items: center; gap: 12px; padding: 15px 14px; border: 1px solid #e8eef6; border-radius: 10px; background: $white; }
-.flow-mini-mark { display: grid; width: 32px; height: 32px; flex: 0 0 32px; place-items: center; border-radius: 9px; color: $white; background: $navy; font-size: .85rem; font-weight: 800; }
-.hero-flow-foot b, .hero-flow-foot small { display: block; }
-.hero-flow-foot b { color: $navy; font-size: .75rem; }
-.hero-flow-foot small { color: #7e8ba0; font-size: .68rem; }
-.flow-arrow { margin-left: auto; color: $blue; font-size: 1.1rem; }
-.illustration-note { margin: 11px 0 0; color: #98a4b5; font-size: .63rem; text-align: right; }
+.hero-screenshot-bar { display: flex; height: 43px; align-items: center; gap: 12px; padding: 0 14px; border-bottom: 1px solid #e7edf5; color: #68778d; background: #fff; font-size: .68rem; font-weight: 650; }
+.window-dots { display: flex; gap: 5px; }
+.window-dots i { width: 7px; height: 7px; border-radius: 50%; background: #d5deea; }
+.window-dots i:first-child { background: #efc3bb; }
+.window-dots i:nth-child(2) { background: #edd9ac; }
+.window-dots i:nth-child(3) { background: #b7d9ca; }
+.hero-preview-tag { margin-left: auto; color: #8a97aa; font-size: .62rem; font-weight: 550; }
+.hero-screenshot-image { overflow: hidden; aspect-ratio: 16 / 10; background: #f1f5fa; }
+.hero-screenshot-image img { display: block; width: 100%; height: 100%; object-fit: contain; background: #f1f5fa; }
 .hero-orbit { position: absolute; width: 350px; height: 350px; border: 1px solid rgba(43, 133, 247, .09); border-radius: 50%; pointer-events: none; }
 .orbit-one { top: -105px; right: -80px; }
 .orbit-two { top: -75px; right: -50px; width: 290px; height: 290px; border-color: rgba(43, 133, 247, .06); }

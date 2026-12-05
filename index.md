@@ -46,23 +46,13 @@ permalink: /
     <div class="section-heading">
       <p class="eyebrow">Inside the platform</p>
       <h2 id="screenshots-title">A closer look at DDX.</h2>
-      <p>Product views make the configured process, review activity, and administration easier to understand.</p>
+      <p>Product views make the configured process, review activity, and administration easier to understand. These previews will show approved DDX screenshots when they are available.</p>
     </div>
-    {% if site.data.screenshots and site.data.screenshots.size > 0 %}
-      <div class="screenshot-grid">
-        {% for screenshot in site.data.screenshots %}
-          {% include screenshot-card.html screenshot=screenshot %}
-        {% endfor %}
-      </div>
-    {% else %}
-      <div class="screenshot-empty">
-        <span class="screenshot-empty-mark" aria-hidden="true">▧</span>
-        <div>
-          <h3>Product screenshots are not included yet.</h3>
-          <p>Approved screenshots can be added to the gallery after review for personal, institutional, and development information. No sample or substitute interface is presented as a real product view.</p>
-        </div>
-      </div>
-    {% endif %}
+    <div class="screenshot-grid">
+      {% for screenshot in site.data.screenshots %}
+        {% include screenshot-card.html screenshot=screenshot %}
+      {% endfor %}
+    </div>
   </div>
 </section>
 

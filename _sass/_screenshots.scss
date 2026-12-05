@@ -1,13 +1,35 @@
 .screenshots-section { padding: 95px 0; background: #fff; }
 .screenshot-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .screenshot-card { overflow: hidden; margin: 0; border: 1px solid $border; border-radius: 15px; background: $white; box-shadow: 0 8px 28px rgba(13, 30, 59, .045); }
-.screenshot-image { display: grid; min-height: 180px; place-items: center; padding: 13px; background: #f1f5fa; }
-.screenshot-image img { width: 100%; height: auto; border: 1px solid #dfe6ef; border-radius: 7px; box-shadow: 0 6px 16px rgba(12, 27, 52, .12); }
+.screenshot-image { overflow: hidden; aspect-ratio: 16 / 9; background: #f1f5fa; }
+.screenshot-image img { display: block; width: 100%; height: 100%; object-fit: contain; background: #f1f5fa; }
 .screenshot-card figcaption { padding: 18px 20px 20px; }
 .screenshot-category { color: $blue; font-size: .65rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
 .screenshot-card h3 { margin: 6px 0 4px; color: $navy; font-size: 1rem; }
 .screenshot-card p { margin: 0; color: $muted; font-size: .82rem; }
-.screenshot-empty { display: flex; min-height: 210px; align-items: center; gap: 18px; padding: 25px; border: 1px dashed #c8d5e5; border-radius: 14px; background: #f8fafd; }
-.screenshot-empty-mark { display: grid; width: 45px; height: 45px; flex: 0 0 45px; place-items: center; border: 1px solid #d6e5f7; border-radius: 13px; color: $blue; background: #fff; font-size: 1.25rem; }
-.screenshot-empty h3 { margin: 0 0 6px; color: $navy; font-size: 1rem; }
-.screenshot-empty p { max-width: 590px; margin: 0; color: $muted; font-size: .86rem; line-height: 1.65; }
+
+.screenshot-placeholder {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 9px;
+  padding: 18px;
+  color: #64728a;
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(43, 133, 247, .055), transparent 58%),
+    linear-gradient(145deg, #f8fafd, #edf2f8);
+  text-align: center;
+}
+
+.placeholder-label { color: #7890ae; font-size: .62rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+.placeholder-rule { width: 32px; height: 2px; border-radius: 2px; background: #85b8f2; }
+.screenshot-placeholder strong { color: #243650; font-size: clamp(.85rem, 1.6vw, 1.05rem); font-weight: 650; }
+.placeholder-status { color: #8290a4; font-size: .72rem; }
+.screenshot-placeholder-hero { gap: 12px; }
+.screenshot-placeholder-hero .placeholder-label { font-size: .7rem; }
+.screenshot-placeholder-hero strong { font-size: clamp(1rem, 2vw, 1.3rem); }
+.screenshot-placeholder-hero .placeholder-status { font-size: .8rem; }

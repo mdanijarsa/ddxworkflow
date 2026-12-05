@@ -1,6 +1,6 @@
 <figure class="screenshot-card">
   <div class="screenshot-image">
-    <img src="{{ include.screenshot.image | relative_url }}" alt="{{ include.screenshot.alt | escape }}" loading="lazy">
+    {% include screenshot-preview.html screenshot=include.screenshot variant="gallery" %}
   </div>
   <figcaption>
     <span class="screenshot-category">{{ include.screenshot.category | escape }}</span>

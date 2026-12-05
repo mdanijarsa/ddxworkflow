@@ -26,7 +26,7 @@ The generated site is written to `_site/`. If Jekyll does not start, confirm Rub
 - `_config.yml` — site metadata, canonical domain, and contact configuration.
 - `_data/navigation.yml` — navigation labels and section links.
 - `_data/features.yml` — capability-card copy.
-- `_data/screenshots.yml` — approved screenshot metadata used by the gallery.
+- `_data/screenshots.yml` — expected production screenshot paths and metadata used by the gallery.
 - `_includes/` — reusable header, footer, hero, workflow, feature, screenshot, and CTA components.
 - `_layouts/` — custom product and default layouts, built on the GitHub Pages-supported Minima theme.
 - `_sass/` and `assets/css/style.scss` — site styles and design tokens.
@@ -39,13 +39,24 @@ This is not a blog. Product copy is in `index.md`; reusable capability and navig
 
 ## Screenshots
 
-Put only approved, publication-safe product screenshots in `assets/images/`. Add each image to `_data/screenshots.yml` with `title`, `description`, `image`, `alt`, `category`, and `featured` values. Use concise, descriptive alt text and avoid unnecessarily large source files. The gallery is generated from this data; mark at most one screenshot `featured: true` to use it in the hero.
+Put product screenshots at the paths already listed in `_data/screenshots.yml`. The current expected assets are:
+
+- `assets/images/ddx-dashboard.png`
+- `assets/images/ddx-workflow-progress.png`
+- `assets/images/ddx-state-action-diagram.png`
+- `assets/images/ddx-review-threads.png`
+- `assets/images/ddx-change-history.png`
+- `assets/images/ddx-administration.png`
+
+The shared screenshot include checks whether each file exists in the Jekyll site. Until it does, a neutral preview placeholder preserves the screenshot's layout and aspect ratio. When a file is added at its configured path, the real image appears automatically; no gallery markup change is needed. To add another screenshot, add its image path and metadata (`title`, `description`, `image`, `alt`, `category`, and `featured`) to `_data/screenshots.yml`. Mark at most one screenshot `featured: true` for the hero.
 
 Before adding or updating an image, inspect the full screenshot at readable zoom. Redact or exclude personal names, email addresses, record identifiers, organization-specific or research participant information, internal URLs, IP addresses, server/database names, development banners, and confidential information. Do not fabricate replacement screenshots. If a candidate image is questionable, do not add it until it has been reviewed.
 
 ### SCREENSHOTS REQUIRING REVIEW
 
-No product screenshots were present in the repository when this website was created. Consequently, no screenshots are currently displayed. Add only screenshots that have passed the review above; the hero and gallery will use them when their metadata is added.
+The six expected screenshot files listed above are not yet present. The site currently shows identifiable placeholders instead. Add candidate images for review, but do not deploy the site as production-ready until every image has passed the publication checks in this README.
+
+The Pages workflow can build a preview without screenshots, but its production deploy job is gated. Only set the repository Actions variable `DDX_SCREENSHOTS_APPROVED` to `true` after all expected product screenshots have been reviewed and approved for public release. Leave it unset or set to any other value to prevent deployment.
 
 ## Updating the site
 
@@ -63,6 +74,10 @@ The `pages.yml` workflow builds the site with GitHub's Pages Jekyll action and d
 `CNAME` contains `ddxworkflow.com`, and `_config.yml` sets `url: https://ddxworkflow.com` with an empty `baseurl`. DNS is not managed by this repository and has not been changed. In repository Pages settings, confirm the custom domain is `ddxworkflow.com` and enable HTTPS once GitHub reports it is available. Verify the production site after deployment at <https://ddxworkflow.com>.
 
 ## PUBLICATION CHECKLIST
+
+- [ ] Add and review all expected product screenshots; replace all preview placeholders
+- [ ] Confirm every screenshot has been approved for public release
+- [ ] Set `DDX_SCREENSHOTS_APPROVED` to `true` only after screenshot review is complete
 
 - [ ] Review every screenshot for sensitive information
 - [ ] Confirm screenshots contain only publishable demo/test information
