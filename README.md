@@ -54,7 +54,16 @@ Before adding or updating an image, inspect the full screenshot at readable zoom
 
 ### SCREENSHOTS REQUIRING REVIEW
 
-The six expected screenshot files listed above are not yet present. The site currently shows identifiable placeholders instead. Add candidate images for review, but do not deploy the site as production-ready until every image has passed the publication checks in this README.
+The six expected screenshot files listed above are not yet present in the repository. The site currently shows identifiable placeholders instead. The following supplied images require review or replacement before they can be added to this public repository:
+
+- `ddx-administration.png` — development banner and detailed administrative, database, authentication, and system configuration areas.
+- `ddx-change-history.png` — personal name, record and protocol identifiers, research and financial details, and internal field names.
+- `ddx-dashboard.png` — development banners, instance details, record identifiers, and research project titles.
+- `ddx-review-threads.png` — personal names, a record identifier, and research-related review discussions and financial details.
+- `ddx-state-action-diagram.png` — development banner, personal names, a record identifier, research and institutional details.
+- `ddx-workflow-progress.png` — personal names, a record identifier, research, institutional, and funding details.
+
+Review candidate images outside this public repository. Add only images approved for public release, and do not deploy the site as production-ready until every image has passed the publication checks in this README.
 
 The Pages workflow can build a preview without screenshots, but its production deploy job is gated. Only set the repository Actions variable `DDX_SCREENSHOTS_APPROVED` to `true` after all expected product screenshots have been reviewed and approved for public release. Leave it unset or set to any other value to prevent deployment.
 
