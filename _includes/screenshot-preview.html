@@ -3,6 +3,12 @@
   <img
     src="{{ screenshot_image | relative_url }}"
     alt="{{ include.screenshot.alt | escape }}"
+    class="screenshot-lightbox-trigger"
+    role="button"
+    tabindex="0"
+    data-lightbox-src="{{ screenshot_image | relative_url }}"
+    data-lightbox-alt="{{ include.screenshot.alt | escape }}"
+    aria-label="Enlarge {{ include.screenshot.alt | escape }}"
     loading="{{ include.loading | default: 'lazy' }}"
     {% if include.priority %}fetchpriority="high"{% endif %}>
 {% else %}

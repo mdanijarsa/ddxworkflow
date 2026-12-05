@@ -40,6 +40,9 @@
 }
 
 @media (max-width: 560px) {
+  .screenshot-lightbox { padding: 12px; }
+  .screenshot-lightbox-image { max-width: calc(100vw - 24px); max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); }
+  .screenshot-lightbox-close { top: 8px; right: 8px; width: 40px; height: 40px; font-size: 28px; }
   .container { width: calc(100% - 36px); }
   .header-inner { min-height: 66px; gap: 12px; }
   .brand { gap: 8px; }
