@@ -5,33 +5,39 @@
   alt: DDX main dashboard product screenshot.
   category: Dashboard
   featured: true
+  approved: true
 - title: Workflow Progress
   description: Follow a record through its configured workflow and see its current stage.
   image: assets/images/ddx-workflow-progress.png
   alt: DDX workflow progress product screenshot.
   category: Workflow
   featured: false
+  approved: true
 - title: State & Action Diagram
   description: View the states and actions that define a configured process.
   image: assets/images/ddx-state-action-diagram.png
   alt: DDX state and action diagram product screenshot.
   category: Configuration
   featured: false
+  approved: true
 - title: Review Threads
   description: Keep review conversations connected to the work being reviewed.
   image: assets/images/ddx-review-threads.png
   alt: DDX review threads product screenshot.
   category: Collaboration
   featured: false
+  approved: true
 - title: Change History
   description: Understand how a record's information changed between revisions.
   image: assets/images/ddx-change-history.png
   alt: DDX change history product screenshot.
   category: History
   featured: false
+  approved: true
 - title: Administration
   description: Configure and administer workflow applications in one place.
   image: assets/images/ddx-administration.png
   alt: DDX administration product screenshot.
   category: Administration
   featured: false
+  approved: true

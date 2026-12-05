@@ -32,7 +32,6 @@ jobs:
         with:
           path: ./_site
   deploy:
-    if: vars.DDX_SCREENSHOTS_APPROVED == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

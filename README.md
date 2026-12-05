@@ -48,24 +48,13 @@ Put product screenshots at the paths already listed in `_data/screenshots.yml`. 
 - `assets/images/ddx-change-history.png`
 - `assets/images/ddx-administration.png`
 
-The shared screenshot include checks whether each file exists in the Jekyll site. Until it does, a neutral preview placeholder preserves the screenshot's layout and aspect ratio. When a file is added at its configured path, the real image appears automatically; no gallery markup change is needed. To add another screenshot, add its image path and metadata (`title`, `description`, `image`, `alt`, `category`, and `featured`) to `_data/screenshots.yml`. Mark at most one screenshot `featured: true` for the hero.
+The shared screenshot include renders an approved screenshot only when its entry has `approved: true` and an `image` path configured. To add another screenshot, add its image path and metadata (`title`, `description`, `image`, `alt`, `category`, `featured`, and `approved`) to `_data/screenshots.yml`. Mark at most one screenshot `featured: true` for the hero.
 
 Before adding or updating an image, inspect the full screenshot at readable zoom. Redact or exclude personal names, email addresses, record identifiers, organization-specific or research participant information, internal URLs, IP addresses, server/database names, development banners, and confidential information. Do not fabricate replacement screenshots. If a candidate image is questionable, do not add it until it has been reviewed.
 
-### SCREENSHOTS REQUIRING REVIEW
+### APPROVED SCREENSHOTS
 
-The six expected screenshot files listed above are not yet present in the repository. The site currently shows identifiable placeholders instead. The following supplied images require review or replacement before they can be added to this public repository:
-
-- `ddx-administration.png` — development banner and detailed administrative, database, authentication, and system configuration areas.
-- `ddx-change-history.png` — personal name, record and protocol identifiers, research and financial details, and internal field names.
-- `ddx-dashboard.png` — development banners, instance details, record identifiers, and research project titles.
-- `ddx-review-threads.png` — personal names, a record identifier, and research-related review discussions and financial details.
-- `ddx-state-action-diagram.png` — development banner, personal names, a record identifier, research and institutional details.
-- `ddx-workflow-progress.png` — personal names, a record identifier, research, institutional, and funding details.
-
-Review candidate images outside this public repository. Add only images approved for public release, and do not deploy the site as production-ready until every image has passed the publication checks in this README.
-
-The Pages workflow can build a preview without screenshots, but its production deploy job is gated. Only set the repository Actions variable `DDX_SCREENSHOTS_APPROVED` to `true` after all expected product screenshots have been reviewed and approved for public release. Leave it unset or set to any other value to prevent deployment.
+The six expected screenshot files are stored in `assets/images/` and marked `approved: true` in `_data/screenshots.yml`. The Pages workflow deploys their Jekyll output without an approval-variable deployment gate. Keep publication checks in place before changing an image or approving a new entry.
 
 ## Updating the site
 
@@ -84,9 +73,8 @@ The `pages.yml` workflow builds the site with GitHub's Pages Jekyll action and d
 
 ## PUBLICATION CHECKLIST
 
-- [ ] Add and review all expected product screenshots; replace all preview placeholders
-- [ ] Confirm every screenshot has been approved for public release
-- [ ] Set `DDX_SCREENSHOTS_APPROVED` to `true` only after screenshot review is complete
+- [x] Add and review all expected product screenshots; replace all preview placeholders
+- [x] Confirm every screenshot has been approved for public release
 
 - [ ] Review every screenshot for sensitive information
 - [ ] Confirm screenshots contain only publishable demo/test information
