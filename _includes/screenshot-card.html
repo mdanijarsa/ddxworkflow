@@ -1,0 +1,10 @@
+<figure class="screenshot-card">
+  <div class="screenshot-image">
+    <img src="{{ include.screenshot.image | relative_url }}" alt="{{ include.screenshot.alt | escape }}" loading="lazy">
+  </div>
+  <figcaption>
+    <span class="screenshot-category">{{ include.screenshot.category | escape }}</span>
+    <h3>{{ include.screenshot.title | escape }}</h3>
+    <p>{{ include.screenshot.description | escape }}</p>
+  </figcaption>
+</figure>

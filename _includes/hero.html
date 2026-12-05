@@ -1,0 +1,41 @@
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-line"></span> DDX Process Workflow</p>
+      <h1 id="hero-title">Turn complex review processes into <span>clear, traceable workflows.</span></h1>
+      <p class="hero-lede">Configure structured processes, guide submissions through review and revision, collaborate on changes, and maintain a detailed history from submission through approval.</p>
+      <div class="hero-actions">
+        <a class="button" href="#overview">Explore DDX <span aria-hidden="true">→</span></a>
+        <a class="button button-secondary" href="#platform">View Platform Capabilities</a>
+      </div>
+      <p class="hero-note">A configurable platform for structured submission, review, and administration.</p>
+    </div>
+    <div class="hero-visual">
+      {% assign hero_screenshot = site.data.screenshots | where: "featured", true | first %}
+      {% if hero_screenshot %}
+        <figure class="screen-frame hero-screen">
+          <div class="screen-topbar"><span></span><span></span><span></span><b>DDX Process Workflow</b></div>
+          <img src="{{ hero_screenshot.image | relative_url }}" alt="{{ hero_screenshot.alt | escape }}" fetchpriority="high">
+          <figcaption class="sr-only">{{ hero_screenshot.title | escape }}: {{ hero_screenshot.description | escape }}</figcaption>
+        </figure>
+      {% else %}
+        <div class="hero-flow" aria-label="Illustrative process stages: Draft, In review, Changes requested, Resubmission, Approved">
+          <div class="hero-flow-top"><span class="flow-label">A process, made visible</span><span class="flow-status"><i></i> Configurable workflow</span></div>
+          <div class="hero-flow-track">
+            <div class="hero-step is-complete"><span class="step-index">01</span><span class="step-dot"></span><strong>Draft</strong><small>Prepare submission</small></div>
+            <div class="hero-step is-current"><span class="step-index">02</span><span class="step-dot"></span><strong>In review</strong><small>Review the record</small></div>
+            <div class="hero-step"><span class="step-index">03</span><span class="step-dot"></span><strong>Decision</strong><small>Advance or revise</small></div>
+          </div>
+          <div class="hero-flow-foot"><span class="flow-mini-mark">D</span><span><b>Progress with context</b><small>See status, actions, and activity together.</small></span><span class="flow-arrow" aria-hidden="true">↗</span></div>
+          <p class="illustration-note">Illustrative workflow — not a product screenshot</p>
+        </div>
+      {% endif %}
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+    </div>
+  </div>
+  <div class="container hero-bottom">
+    <span>CONFIGURE <i></i> MANAGE <i></i> COLLABORATE <i></i> TRACK</span>
+    <a href="#overview">Explore the platform <span aria-hidden="true">↓</span></a>
+  </div>
+</section>

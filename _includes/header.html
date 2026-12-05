@@ -1,0 +1,20 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="DDX Process Workflow home">
+      <img src="{{ '/assets/images/ddx-mark.svg' | relative_url }}" width="36" height="36" alt="">
+      <span class="brand-name">DDX <span>Process Workflow</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="menu-toggle-label">Menu</span>
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="primary-navigation" id="primary-navigation" aria-label="Primary navigation">
+      <ul>
+        {% for item in site.data.navigation %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.label | escape }}</a></li>
+        {% endfor %}
+      </ul>
+      <a class="button button-small button-nav" href="{{ '#overview' | relative_url }}">Explore DDX</a>
+    </nav>
+  </div>
+</header>

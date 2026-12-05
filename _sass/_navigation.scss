@@ -1,0 +1,19 @@
+.site-header {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  border-bottom: 1px solid rgba(226, 232, 241, .82);
+  background: rgba(255, 255, 255, .94);
+  backdrop-filter: blur(14px);
+}
+
+.header-inner { display: flex; min-height: 78px; align-items: center; justify-content: space-between; gap: 28px; }
+.brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 10px; color: $navy; text-decoration: none; }
+.brand img { width: 36px; height: 36px; }
+.brand-name { font-size: .98rem; font-weight: 800; letter-spacing: -.035em; line-height: 1.1; }
+.brand-name span { display: block; margin-top: 3px; color: #64728a; font-size: .66rem; font-weight: 650; letter-spacing: .075em; text-transform: uppercase; }
+.primary-navigation { display: flex; align-items: center; gap: 24px; }
+.primary-navigation ul { display: flex; align-items: center; gap: clamp(13px, 2vw, 27px); margin: 0; padding: 0; list-style: none; }
+.primary-navigation li a { color: #46536b; font-size: .82rem; font-weight: 600; text-decoration: none; transition: color .18s ease; }
+.primary-navigation li a:hover { color: $blue; }
+.menu-toggle { display: none; }

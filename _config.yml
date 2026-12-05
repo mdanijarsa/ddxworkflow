@@ -1,0 +1,31 @@
+title: DDX Process Workflow
+description: Configurable enterprise workflow platform for structured submission, review, revision, approval, and administrative processes.
+url: https://ddxworkflow.com
+baseurl: ""
+theme: minima
+markdown: kramdown
+permalink: pretty
+timezone: UTC
+
+# Set this to the approved production contact address before publication.
+contact_email: ""
+
+header_pages: []
+minima:
+  social_links: []
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .bundle
+  - .git
+  - assets/main.scss
+  - assets/minima-social-icons.svg

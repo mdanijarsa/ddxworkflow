@@ -1,0 +1,39 @@
+- title: Workflow configuration
+  description: Configure workflow states, actions, and process behavior around the work being managed.
+  group: configure
+- title: Structured forms
+  description: Create guided data-entry experiences for configurable, workflow-driven processes.
+  group: configure
+- title: Data configuration
+  description: Configure the application data types and structures used by a process.
+  group: configure
+- title: Dashboards
+  description: See submissions and workflow activity in context.
+  group: manage
+- title: Role-based views
+  description: Present relevant information and available actions according to configured roles.
+  group: manage
+- title: Workflow progress
+  description: Understand where a record is within its configured process.
+  group: manage
+- title: Review threads
+  description: Keep review conversations associated with the work being reviewed.
+  group: collaborate
+- title: Requested changes
+  description: Record review feedback and guide a submission toward its next revision.
+  group: collaborate
+- title: Resubmissions
+  description: Continue the review process as updated information is submitted.
+  group: collaborate
+- title: Workflow history
+  description: Maintain visibility into workflow transitions and related activity.
+  group: track
+- title: Revision visibility
+  description: See how information changes between revisions.
+  group: track
+- title: Administrative tools
+  description: Centralize product configuration, authentication settings, API-related administration, and scheduled tasks.
+  group: administer
+- title: AI-assisted configuration
+  description: Use AI-assisted configuration as one tool within the broader workflow platform.
+  group: administer

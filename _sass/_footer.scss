@@ -1,0 +1,17 @@
+.site-footer { color: #d8e1ef; background: #081326; }
+.footer-main { display: flex; align-items: flex-start; justify-content: space-between; gap: 40px; padding-top: 44px; padding-bottom: 38px; }
+.brand-footer { color: $white; }
+.brand-footer .brand-name span { color: #99a9c2; }
+.footer-brand > p { margin: 14px 0 0; color: #97a6bc; font-size: .8rem; }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 11px 24px; max-width: 610px; padding-top: 9px; }
+.footer-links a { color: #c1ccdc; font-size: .78rem; text-decoration: none; }
+.footer-links a:hover { color: $white; text-decoration: underline; text-underline-offset: 4px; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 15px; padding-top: 17px; padding-bottom: 19px; border-top: 1px solid rgba(226, 232, 241, .13); color: #8292aa; font-size: .68rem; }
+.privacy-page { min-height: 55vh; padding: 90px 0 110px; }
+.privacy-content { max-width: 780px; }
+.privacy-content h1 { margin: 0 0 20px; color: $navy; font-size: clamp(2.3rem, 5vw, 3.8rem); letter-spacing: -.06em; line-height: 1.1; }
+.privacy-content h2 { margin: 37px 0 10px; color: $navy; font-size: 1.2rem; }
+.privacy-content p { color: $muted; }
+.not-found { display: grid; min-height: 57vh; place-items: center; padding: 70px 0; text-align: center; }
+.not-found h1 { margin: 0; color: $navy; font-size: clamp(3rem, 8vw, 6rem); letter-spacing: -.07em; line-height: 1; }
+.not-found p { max-width: 480px; margin: 18px auto 26px; color: $muted; }
