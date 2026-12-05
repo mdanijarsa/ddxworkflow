@@ -1,0 +1,17 @@
+<section class="contact-section" id="contact" aria-labelledby="contact-title">
+  <div class="container contact-panel">
+    <div>
+      <p class="eyebrow eyebrow-light">Explore DDX</p>
+      <h2 id="contact-title">See DDX Process Workflow in action.</h2>
+      <p>Explore how configurable forms, workflow states, review collaboration, revision management, and administrative tools come together in DDX.</p>
+    </div>
+    <div class="contact-action">
+      <a class="button button-light" href="#contact-details">Request Information <span aria-hidden="true">→</span></a>
+      {% if site.contact_email and site.contact_email != "" %}
+        <p><a href="mailto:{{ site.contact_email | escape }}">{{ site.contact_email | escape }}</a></p>
+      {% else %}
+        <p id="contact-details">Production contact details will be added before publication.</p>
+      {% endif %}
+    </div>
+  </div>
+</section>

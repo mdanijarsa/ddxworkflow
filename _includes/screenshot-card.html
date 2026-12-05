@@ -1,0 +1,10 @@
+<figure class="screenshot-card">
+  <div class="screenshot-image">
+    {% include screenshot-preview.html screenshot=include.screenshot variant="gallery" %}
+  </div>
+  <figcaption>
+    <span class="screenshot-category">{{ include.screenshot.category | escape }}</span>
+    <h3>{{ include.screenshot.title | escape }}</h3>
+    <p>{{ include.screenshot.description | escape }}</p>
+  </figcaption>
+</figure>
