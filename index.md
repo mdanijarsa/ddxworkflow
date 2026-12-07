@@ -41,6 +41,29 @@ permalink: /
 
 {% include workflow.html %}
 
+<section class="product-video" id="demo">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">See DDX in action</p>
+      <h2>See how DDX Process Workflow works</h2>
+      <p>
+        Watch a quick overview of how DDX helps teams manage structured
+        processes, reviews, and workflow progress.
+      </p>
+    </div>
+    <div class="video-wrapper">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/TXy9S30Ite0"
+        title="DDX Process Workflow overview"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
 <section class="screenshots-section" id="product-views" aria-labelledby="screenshots-title">
   <div class="container">
     <div class="section-heading">
