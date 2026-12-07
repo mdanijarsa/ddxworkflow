@@ -34,7 +34,17 @@
 .screenshot-placeholder-hero strong { font-size: clamp(1rem, 2vw, 1.3rem); }
 .screenshot-placeholder-hero .placeholder-status { font-size: .8rem; }
 
-.screenshot-lightbox-trigger { cursor: zoom-in; }
+.screenshot-lightbox-trigger {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: zoom-in;
+}
+.hero-screenshot-image .screenshot-lightbox-trigger { display: block; }
 .lightbox-open { overflow: hidden; }
 .screenshot-lightbox {
   position: fixed;
@@ -47,6 +57,9 @@
   background: rgba(6, 12, 28, .88);
 }
 .screenshot-lightbox[hidden] { display: none; }
+.screenshot-lightbox-content {
+  display: contents;
+}
 .screenshot-lightbox-image {
   display: block;
   width: auto;

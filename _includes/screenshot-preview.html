@@ -1,16 +1,20 @@
 {% assign screenshot_image = include.screenshot.image | default: "" %}
 {% if include.screenshot.approved == true and screenshot_image != "" %}
-  <img
-    src="{{ screenshot_image | relative_url }}"
-    alt="{{ include.screenshot.alt | escape }}"
+  <button
+    type="button"
     class="screenshot-lightbox-trigger"
-    role="button"
-    tabindex="0"
     data-lightbox-src="{{ screenshot_image | relative_url }}"
     data-lightbox-alt="{{ include.screenshot.alt | escape }}"
+    data-lightbox-caption="{{ include.screenshot.title | escape }}: {{ include.screenshot.description | escape }}"
     aria-label="Enlarge {{ include.screenshot.alt | escape }}"
-    loading="{{ include.loading | default: 'lazy' }}"
-    {% if include.priority %}fetchpriority="high"{% endif %}>
+    aria-haspopup="dialog"
+    aria-controls="screenshot-lightbox">
+    <img
+      src="{{ screenshot_image | relative_url }}"
+      alt="{{ include.screenshot.alt | escape }}"
+      loading="{{ include.loading | default: 'lazy' }}"
+      {% if include.priority %}fetchpriority="high"{% endif %}>
+  </button>
 {% else %}
   <!-- Screenshot placeholder: keep this neutral until the real product image is reviewed and approved. -->
   <div
