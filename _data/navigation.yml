@@ -10,3 +10,5 @@
   url: "#deployment"
 - label: Contact
   url: "#contact"
+- label: Demo
+  url: "demo"
