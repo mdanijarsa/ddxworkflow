@@ -47,8 +47,7 @@ permalink: /
       <p class="eyebrow">See DDX in action</p>
       <h2>See how DDX Process Workflow works</h2>
       <p>
-        Watch a quick overview of how DDX helps teams manage structured
-        processes, reviews, and workflow progress.
+        Get a quick look at DDX Process Workflow and see how the platform brings structured workflows, reviews, and process visibility together.
       </p>
     </div>
     <div class="video-wrapper">
